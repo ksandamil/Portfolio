@@ -49,7 +49,7 @@ export default function Portfolio() {
             desc: 'Full-stack React & Tailwind portfolio showcasing my projects and skills',
             tags: ['React', 'Node.js', 'MongoDB', 'Tailwind CSS'],
             gradient: 'from-blue-600 to-cyan-600',
-            
+            repo: "https://github.com/ksandamil/Portfolio.git",
             image: portfoliocover,
         },
         {
