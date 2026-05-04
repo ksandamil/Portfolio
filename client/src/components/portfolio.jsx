@@ -262,10 +262,10 @@ export default function Portfolio() {
         e.preventDefault();
 
         emailjs.send(
-            "service_m1uw756",     // replace with your EmailJS service ID
-            "template_p78vj69",    // replace with your EmailJS template ID
+            "service_m1uw756",     
+            "template_p78vj69",    
             formData,
-            "Sm1bgDSQ0eZEx_Ya6"      // replace with your EmailJS public key
+            "Sm1bgDSQ0eZEx_Ya6"     
         )
             .then(
                 (result) => {
@@ -421,7 +421,7 @@ export default function Portfolio() {
                         <div className="flex flex-wrap gap-4 space-x-6">
                             {[
                                 { Icon: Github, link: "https://github.com/ksandamil" },
-                                { Icon: Linkedin, link: "https://www.linkedin.com/in/kulani-sandamila/" },
+                                { Icon: Linkedin, link: "https://www.linkedin.com/in/kulani-sandamila-00639a36b?utm_source=share_via&utm_content=profile&utm_medium=member_android" },
                                 { Icon: Mail, link: "mailto:kulanisandamila1111@gmail.com" },
                             ].map(({ Icon, link }, i) => (
                                 <a
